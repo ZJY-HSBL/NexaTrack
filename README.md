@@ -2,13 +2,13 @@
 
 **Context-aware cross-scale Transformer tracking for robust visual target localization · 面向鲁棒视觉目标定位的上下文感知跨尺度 Transformer 跟踪框架**
 
-NexaTrack is a complete PyTorch implementation of a single-object visual tracking system built around three components: a cross-scale shifted-window feature extractor, nested context-aware attention for correlation refinement, and a dual-branch Transformer decoder with corner-distribution prediction.
+NexaTrack implements single-object tracking in PyTorch using a shifted-window backbone, nested attention and a dual-branch Transformer decoder that predicts bounding-box corner distributions.
 
-NexaTrack 是一个完整的 PyTorch 单目标视觉跟踪项目，核心由三部分构成：跨尺度移位窗口特征提取网络、用于相关性细化的嵌套上下文感知注意力，以及带角点概率分布预测头的双分支 Transformer 解码器。
+NexaTrack 是 PyTorch 单目标跟踪算法，采用跨尺度移位窗口特征提取网络、用于相关性细化的嵌套上下文感知注意力，以及带角点概率分布预测头的双分支 Transformer 解码器。
 
 > Method provenance is retained in `NOTICE.md`. / 方法来源信息保留在 `NOTICE.md` 中。
 
-## Highlights / 核心特性
+## Method / 方法
 
 - **Cross-scale visual encoding / 跨尺度视觉编码**：three-stage shifted-window backbone fuses intermediate and deep features before tokenization. / 三阶段移位窗口骨干网络融合中层与深层特征后再进行序列化。
 - **Nested context-aware attention / 嵌套上下文感知注意力**：the Q-K correlation map is refined by a second attention operation over correlation vectors before the final softmax. / 在最终 softmax 前，对 Q-K 相关图中的相关向量再次执行注意力细化。
